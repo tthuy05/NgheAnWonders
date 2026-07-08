@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghệ An - Miền Di Sản Xanh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="nav" aria-label="Điều hướng chính">
+            <a class="nav__logo" href="#hero">Nghệ An Travel</a>
+
+            <button class="nav__toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+            </button>
+
+            <ul class="nav__menu">
+                <li class="nav__item"><a class="nav__link active" href="#hero">Trang chủ</a></li>
+                <li class="nav__item"><a class="nav__link" href="#destinations">Địa danh</a></li>
+                <li class="nav__item"><a class="nav__link" href="#culture">Tinh hoa</a></li>
+                <li class="nav__item"><a class="nav__link" href="#about">Giới thiệu</a></li>
+                <li class="nav__item"><a class="nav__link" href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero section" id="hero">
+            <div class="hero__bg" aria-hidden="true"></div>
+            <div class="hero__overlay" aria-hidden="true"></div>
+            <div class="hero__content fadeInUp">
+                <p class="hero__eyebrow">Du lịch miền Tây xứ Nghệ</p>
+                <h1 class="hero__title">Nghệ An - Miền Di Sản Xanh</h1>
+                <p class="hero__text">Khám phá vẻ đẹp hoang sơ của dải đất miền Trung</p>
+                <a class="hero__button" href="#destinations">Khám phá ngay</a>
+
+                <div class="hero__stats" aria-label="Thông tin nổi bật">
+                    <div class="hero__stat">
+                        <strong class="hero__stat-number">457+</strong>
+                        <span class="hero__stat-label">Di tích</span>
+                    </div>
+                    <div class="hero__stat">
+                        <strong class="hero__stat-number">82km</strong>
+                        <span class="hero__stat-label">Bờ biển</span>
+                    </div>
+                    <div class="hero__stat">
+                        <strong class="hero__stat-number">37</strong>
+                        <span class="hero__stat-label">Dân tộc</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations -->
+        <section class="destinations section" id="destinations">
+            <div class="container">
+                <div class="section-heading fadeInUp">
+                    <span class="section-heading__kicker">Hành trình nên thử</span>
+                    <h2 class="section-heading__title">Điểm Đến Nổi Bật</h2>
+                    <p class="section-heading__text">Từ biển xanh, thác trắng đến rừng già và miền văn hóa, Nghệ An mở ra một bản đồ khám phá giàu cảm xúc.</p>
+                </div>
+
+                <div class="destinations__grid">
+                    <article class="destination-card fadeInUp" data-destination-id="cua-lo">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Biển Cửa Lò">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Biển Cửa Lò">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Biển Cửa Lò</h3>
+                            <p class="destination-card__text">Bãi biển đẹp nhất Bắc Trung Bộ với bờ cát dài, nắng vàng và nhịp sống biển rộn ràng.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="thanh-chuong-tea">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Đảo chè Thanh Chương">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Đảo chè Thanh Chương">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Đảo chè Thanh Chương</h3>
+                            <p class="destination-card__text">Thiên đường xanh giữa đại ngàn, nơi những đồi chè ôm lấy mặt nước trong veo.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="pu-mat">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Vườn quốc gia Pù Mát">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Vườn quốc gia Pù Mát">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Vườn quốc gia Pù Mát</h3>
+                            <p class="destination-card__text">Khu dự trữ sinh quyển thế giới với rừng nguyên sinh, thác ghềnh và hệ sinh thái quý hiếm.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="kim-lien">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Khu di tích Kim Liên">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Khu di tích Kim Liên">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Khu di tích Kim Liên</h3>
+                            <p class="destination-card__text">Quê hương Chủ tịch Hồ Chí Minh, lắng đọng trong nếp nhà tranh và ký ức làng quê Việt.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="khe-kem">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Thác Khe Kèm">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Thác Khe Kèm">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Thác Khe Kèm</h3>
+                            <p class="destination-card__text">Dải lụa trắng giữa rừng già, mang theo hơi nước mát lành của đại ngàn Con Cuông.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="den-cuong">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Đền Cuông">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Đền Cuông">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Đền Cuông</h3>
+                            <p class="destination-card__text">Huyền thoại Mỵ Châu - Trọng Thủy hòa vào kiến trúc cổ và không gian linh thiêng.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="bai-lu">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Bãi Lữ">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Bãi Lữ">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Bãi Lữ</h3>
+                            <p class="destination-card__text">Viên ngọc xanh của Nghệ An, nơi núi rừng cúi xuống chạm vào sóng biển yên bình.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card fadeInUp" data-destination-id="muong-long">
+                        <div class="destination-card__media">
+                            <img class="destination-card__image lazy-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80" alt="Mường Lống">
+                            <button class="destination-card__favorite" type="button" aria-label="Yêu thích Mường Lống">♡</button>
+                        </div>
+                        <div class="destination-card__content">
+                            <h3 class="destination-card__title">Mường Lống</h3>
+                            <p class="destination-card__text">Săn mây giữa đại ngàn, chạm vào nhịp sống vùng cao và những triền núi xanh thẳm.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culture -->
+        <section class="culture section" id="culture">
+            <div class="container">
+                <div class="section-heading section-heading--left fadeInUp">
+                    <span class="section-heading__kicker">Bản sắc địa phương</span>
+                    <h2 class="section-heading__title">Tinh Hoa Xứ Nghệ</h2>
+                    <p class="section-heading__text">Mỗi món ăn, câu hát và lễ hội đều giữ lại một phần khí chất mộc mạc, sâu nặng của miền đất này.</p>
+                </div>
+
+                <div class="culture__grid">
+                    <article class="culture-card fadeInUp">
+                        <div class="culture-card__icon" aria-hidden="true">🍜</div>
+                        <h3 class="culture-card__title">Ẩm thực</h3>
+                        <p class="culture-card__text">Cháo lươn cay nồng, nhút Thanh Chương giòn thơm và tương Nam Đàn đậm vị tạo nên ký ức khó quên trên bàn ăn xứ Nghệ.</p>
+                    </article>
+
+                    <article class="culture-card fadeInUp">
+                        <div class="culture-card__icon" aria-hidden="true">🎶</div>
+                        <h3 class="culture-card__title">Văn hóa</h3>
+                        <p class="culture-card__text">Ví giặm ngân lên cùng giọng nói chân tình, truyền thống hiếu học và tinh thần bền bỉ của con người Nghệ An.</p>
+                    </article>
+
+                    <article class="culture-card fadeInUp">
+                        <div class="culture-card__icon" aria-hidden="true">🏮</div>
+                        <h3 class="culture-card__title">Lễ hội</h3>
+                        <p class="culture-card__text">Lễ hội Đền Cuông, Làng Sen và những sinh hoạt cộng đồng kết nối quá khứ với đời sống hôm nay.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <div class="container about__container">
+                <div class="about__content fadeInUp">
+                    <span class="section-heading__kicker">Miền di sản xanh</span>
+                    <h2 class="about__title">Về Nghệ An</h2>
+                    <p class="about__text">Nghệ An là vùng đất rộng lớn của Bắc Trung Bộ, nơi biển Cửa Lò mở ra những bình minh trong trẻo, rừng Pù Mát giữ màu xanh nguyên sinh, còn những bản làng miền Tây ôm trong mình nhịp sống bình dị. Trên dải đất ấy, di sản lịch sử, văn hóa ví giặm, hương vị dân gian và sự chân thành của con người hòa quyện thành một lời mời gọi đầy cuốn hút cho mọi hành trình khám phá.</p>
+
+                    <div class="about__counters" aria-label="Số liệu về Nghệ An">
+                        <div class="about__counter">
+                            <strong class="about__counter-number" data-target="457">0</strong>
+                            <span class="about__counter-label">Di tích</span>
+                        </div>
+                        <div class="about__counter">
+                            <strong class="about__counter-number" data-target="82">0</strong>
+                            <span class="about__counter-label">Km bờ biển</span>
+                        </div>
+                        <div class="about__counter">
+                            <strong class="about__counter-number" data-target="37">0</strong>
+                            <span class="about__counter-label">Dân tộc anh em</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__image-wrap fadeInUp">
+                    <img class="about__image" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Phong cảnh núi rừng và đồng quê xanh mát">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="container contact__container">
+                <div class="contact__form-wrap fadeInUp">
+                    <div class="section-heading section-heading--left">
+                        <span class="section-heading__kicker">Kết nối hành trình</span>
+                        <h2 class="section-heading__title">Liên Hệ</h2>
+                    </div>
+
+                    <form class="contact-form" novalidate>
+                        <div class="contact-form__group">
+                            <label class="contact-form__label" for="name">Họ tên</label>
+                            <input class="contact-form__input" type="text" id="name" name="name" autocomplete="name">
+                            <span class="contact-form__error" data-error-for="name"></span>
+                        </div>
+
+                        <div class="contact-form__group">
+                            <label class="contact-form__label" for="email">Email</label>
+                            <input class="contact-form__input" type="email" id="email" name="email" autocomplete="email">
+                            <span class="contact-form__error" data-error-for="email"></span>
+                        </div>
+
+                        <div class="contact-form__group">
+                            <label class="contact-form__label" for="message">Tin nhắn</label>
+                            <textarea class="contact-form__textarea" id="message" name="message" rows="5"></textarea>
+                            <span class="contact-form__error" data-error-for="message"></span>
+                        </div>
+
+                        <button class="contact-form__button" type="submit">Gửi tin nhắn</button>
+                        <p class="contact-form__status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <aside class="contact-info fadeInUp" aria-label="Thông tin liên hệ">
+                    <h3 class="contact-info__title">Nghệ An Travel</h3>
+                    <p class="contact-info__text">Đồng hành cùng bạn trên những cung đường biển, rừng và miền di sản của xứ Nghệ.</p>
+
+                    <ul class="contact-info__list">
+                        <li class="contact-info__item"><i class="fa-solid fa-location-dot"></i><span>TP Vinh, Nghệ An</span></li>
+                        <li class="contact-info__item"><i class="fa-solid fa-phone"></i><span>0238 000 000</span></li>
+                        <li class="contact-info__item"><i class="fa-solid fa-envelope"></i><a href="mailto:hello@ngheantravel.vn">hello@ngheantravel.vn</a></li>
+                    </ul>
+
+                    <div class="contact-info__socials" aria-label="Mạng xã hội">
+                        <a class="contact-info__social" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a class="contact-info__social" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a class="contact-info__social" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a class="contact-info__social" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="site-footer__text">© 2026 Nghệ An Travel. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Về đầu trang">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
